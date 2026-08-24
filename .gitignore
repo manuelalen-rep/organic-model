@@ -1,0 +1,9 @@
+cd .\organic-model
+
+# Crear un .gitignore básico para no subir venv ni temporales de Python
+@"
+__pycache__/
+*.pyc
+venv/
+.env
+"@ | Out-File -Encoding utf8 .gitignore
